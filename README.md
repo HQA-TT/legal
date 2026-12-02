@@ -2,7 +2,7 @@
 
 Static English Privacy Policies and Terms of Service for NijPath Browser, Novalira, and ShortFlix. No app source, API keys, Firebase configuration, signing files, or advertising unit IDs belong in this repository.
 
-- Packages: `com.tt.browser.tw`, `com.tt.novalira.on`, and `com.tt.shortflix.on`
+- Packages: `com.tt.browser.tw`, `com.tt.novalira.on`, `com.tt.shortflix.on`, and `com.tt.plotzy.on`
 - Operator: H-VNCareer
 - Contact: long123v123@gmail.com (confirmed by the operator)
 - Effective date: 27 September 2026 (NijPath / Novalira); 22 November 2026 (ShortFlix)
@@ -19,6 +19,8 @@ Expected public URLs after Pages is enabled:
 - https://hqa-tt.github.io/legal/nijpath/terms.html
 - https://hqa-tt.github.io/legal/shortflix/privacy.html
 - https://hqa-tt.github.io/legal/shortflix/terms.html
+- https://hqa-tt.github.io/legal/plotzy/privacy.html
+- https://hqa-tt.github.io/legal/plotzy/terms.html
 
 Verify both public URLs respond successfully before entering them in Play Console.
 
